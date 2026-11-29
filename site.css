@@ -21,3 +21,33 @@ body { margin: 0; background: var(--ground); }
 .site-footer__line { margin: 0; color: var(--ink); }
 .site-footer__fine { margin: 0; color: var(--ink-faint); }
 @media (max-width: 767px) { .site-footer { padding: var(--space-16) var(--space-4); } }
+
+/* Photos in natural colour */
+.ob-about__shot > img { filter: none; }
+
+/* YEVSA portrait: plain, natural colour, no blend or hover effect */
+.ob-founder__portrait > img, .ob-founder:hover .ob-founder__portrait > img { filter: none; transition: none; }
+.ob-founder__name { mix-blend-mode: normal; }
+
+/* Chapters she has produced: lava Syne caps, slashes, a slow light chase */
+.ob-founder__chapters { max-width: none; }
+.ob-founder__chapters ul.site-chase {
+  gap: var(--space-2) 0;
+  font: 800 clamp(14px, 1.05vw, 16px)/1.4 var(--font-display); text-transform: uppercase; letter-spacing: 0;
+  color: var(--lava);
+}
+.site-chase li { color: var(--lava); animation: site-chase 8s linear infinite; }
+.site-chase li + li::before { content: "/"; color: var(--ink-faint); font-weight: 400; margin: 0 var(--space-2); }
+.site-chase li:nth-child(2) { animation-delay: 1s; }
+.site-chase li:nth-child(3) { animation-delay: 2s; }
+.site-chase li:nth-child(4) { animation-delay: 3s; }
+.site-chase li:nth-child(5) { animation-delay: 4s; }
+.site-chase li:nth-child(6) { animation-delay: 5s; }
+.site-chase li:nth-child(7) { animation-delay: 6s; }
+.site-chase li:nth-child(8) { animation-delay: 7s; }
+@keyframes site-chase { 0%, 16%, 100% { color: var(--lava); } 4%, 12% { color: var(--yellow); } }
+@media (min-width: 1280px) { .ob-founder__chapters ul.site-chase { flex-wrap: nowrap; white-space: nowrap; } }
+@media (prefers-reduced-motion: reduce) { .site-chase li { animation: none; } }
+
+/* Footer social icons line up with the text edge */
+.site-footer__links .ob-social { margin-left: -13px; }
