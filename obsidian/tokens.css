@@ -1,0 +1,154 @@
+/* Obsidian — generated from tokens.json */
+:root, [data-theme="night"] {
+  --ground: #1c1b19; /* Page background everywhere: the obsidian itself. Warm near-black, never pure #000. */
+  --surface: #242220; /* Alternating section bands, event rows on hover, footer. One step up from ground. */
+  --raised: #2e2b29; /* Inputs, menu panel, tooltips: anything that sits on top of surface. */
+  --hairline: #3a3633; /* Decorative 1px rules between list rows and sections. Never the only cue for a control (1.3:1 on ground). */
+  --border: #7d7369; /* Control borders: inputs, secondary buttons at rest. 3.5:1 on ground, 3.0:1 on raised. */
+  --ink: #efe8de; /* Primary text and the bone-coloured wordmark on ground, surface and raised (16.3:1 / 15.4:1 / 14.2:1). */
+  --ink-muted: #a89e92; /* Secondary text: venue, city, body copy under a display line. On ground, surface, raised (7.5:1 / 7.1:1 / 6.6:1). */
+  --ink-faint: #9a9083; /* Tertiary text: captions, photo credits, footer legal. Still 4.8:1 on raised; never smaller than caption. */
+  --yellow: #ffc21a; /* Molten yellow, the first accent: rail rules, the focus ring, the scroll cue, portrait years, the Few left outline and the Tonight tag fill. 12.2:1 on ground. Small marks and lines only; it is never a button fill and never a kicker above a heading. */
+  --on-yellow: #0b0a09; /* Text on a yellow fill (the Tonight tag), at 12.2:1. */
+  --lava: #ff6b00; /* True lava orange, the one action colour: the primary button fill, Tickets links, the active nav underline, social icons and link arrows on hover, the second line of the About headline, and text selection. Text on it is on-lava. 6.9:1 on ground as text or icon. */
+  --lava-hover: #ff8a1f; /* Hover and pressed state of lava fills and lava text (8.4:1 on ground). */
+  --on-lava: #0b0a09; /* Text and icons on a lava or lava-hover fill (6.9:1 / 8.4:1). Never bone on lava, which fails at 2.4:1. */
+  --error: #ff3b30; /* The iPhone red, for form and system errors only, always with a written message. 5.6:1 on ground. Place error text on ground, not inside a raised field (4.9:1 there is fine for 16px and up only). Never decorative. */
+  --bone: #efe8de; /* Inverted band background for the rare light section (press quote, poster wall). Same value as ink by design. Yellow fails on it (1.6:1), so a bone band uses lava-deep for accents. */
+  --bone-2: #e3dacc; /* Cards and rows inside a bone band. */
+  --ink-inverse: #1c1b19; /* Text on bone and bone-2 (15.4:1 / 13.8:1). */
+  --ink-inverse-muted: #5e554c; /* Secondary text on bone and bone-2 (6.0:1 / 5.3:1). */
+  --lava-deep: #9e4300; /* Lava text and links inside a bone band (5.3:1 on bone, 4.7:1 on bone-2). Fills there stay lava with on-lava text. */
+  --scrim: rgba(28,27,25,0.62); /* One flat shade over every photo or video that carries text (the Robot Heart wash). No gradient fades. */
+  --scrim-deep: rgba(28,27,25,0.86); /* The heavier flat shade over portraits in the artist strip, so the vertical names read. */
+}
+:root {
+  --space-1: 4px; /* Icon-to-text gap, tag padding block. */
+  --space-2: 8px; /* Gap inside a meta line, between stacked labels. */
+  --space-3: 12px; /* Tag padding inline, input padding block. */
+  --space-4: 16px; /* Phone page gutter; card padding; input padding inline. */
+  --space-6: 24px; /* Desktop gutter; event row padding block; button padding inline. */
+  --space-8: 32px; /* Gap between a section label and its title. */
+  --space-12: 48px; /* Gap between a section title and its content. */
+  --space-16: 64px; /* Section padding on phones. */
+  --space-24: 96px; /* Section padding on tablet. */
+  --space-32: 160px; /* Section padding on desktop: Obsidian breathes. Never cut below space-24 to fit more. */
+  --radius-none: 0px; /* Every shape: buttons, inputs, images, tags. Obsidian breaks into sharp edges, and there are no pills or rounded cards. */
+  --radius-hair: 2px; /* Only the focus ring's corners, so it reads as drawn, not boxy. */
+  --container: 1280px; /* Max content width. Full-bleed media ignores it. */
+  --measure: 62ch; /* Max line length for body-l and body. */
+  --nav-height: 64px; /* Top bar height; 56px on phones. */
+  --rail-width: 56px; /* Width of the vertical label rail on desktop (hidden under 1024px). */
+  --font-display: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
+  --text-display-xl: 800 96px/0.92 var(--font-display); /* One per page, for a page's own name where the logo isn't used. Uppercase. Steps down to 48px at 390px wide, because Syne is wide. */
+  --text-display-l: 800 64px/0.95 var(--font-display); /* Section titles. Uppercase. About 36px on phones, sized so two-word titles fit 390px. */
+  --text-display-m: 700 40px/1 var(--font-display); /* Headliner names on an event page and sub-sections. Uppercase. 30px on phones. */
+  --text-title: 700 28px/1.15 var(--font-display); /* Card titles and venue names. Sentence case. */
+  --text-incantation: 600 24px/1.3 var(--font-display); /* The brand's spoken lines: the tagline and short pull-lines. Sentence case at 600, where Syne keeps its character. 20px on phones. */
+  --text-event-name: 800 24px/1.05 var(--font-display); /* Headliners in event rows and cards. Uppercase. 19px on phones. */
+  --text-body-l: 400 19px/1.6 var(--font-sans); /* Lede copy under section titles. Max 62ch. */
+  --text-body: 400 16px/1.6 var(--font-sans); /* Default running text, FAQ, details. */
+  --text-label: 600 12px/1.3 var(--font-sans); /* Nav links and rail labels only. Uppercase, lightly tracked, in ink-muted. Never a kicker above a heading, and never for metadata. */
+  --text-button: 700 13px/1 var(--font-sans); /* Button and link-action text. Uppercase. */
+  --text-meta: 600 14px/1.4 var(--font-sans); /* Dates, venue and city lines in sentence case with tabular figures. One fact per line instead of strings joined with dots. */
+  --text-caption: 400 12px/1.5 var(--font-sans); /* Photo credits and footer fine print. ink-faint at minimum. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 96px;
+  line-height: 0.92;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.display-l {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.display-m {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0em;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0em;
+}
+.incantation {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.event-name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: 0em;
+}
+.body-l {
+  font-family: var(--font-sans);
+  font-size: 19px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.meta {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+@font-face {
+  font-family: "Syne";
+  src: url("fonts/Syne-Variable.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("fonts/Manrope-Variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

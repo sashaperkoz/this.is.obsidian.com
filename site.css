@@ -1,0 +1,23 @@
+/* Site glue: page-level rules the Obsidian bundle leaves to the build. Tokens only, no hex values. */
+html { background: var(--ground); scroll-behavior: smooth; }
+body { margin: 0; background: var(--ground); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Anchored sections clear the sticky nav */
+[id] { scroll-margin-top: var(--nav-height); }
+
+/* About sits on the alternate band */
+.ob-about.ob-section--surface { background: var(--surface); border-block: 1px solid var(--hairline); }
+@media (max-width: 1023px) { .ob-about { padding: var(--space-24) var(--space-6); } }
+@media (max-width: 767px) { .ob-about { padding: var(--space-16) var(--space-4); } }
+
+/* Quiet follow link under the past chapters strip */
+.site-follow { margin-top: var(--space-12); }
+
+/* Footer: wordmark, the tagline, one link, fine print */
+.site-footer { background: var(--surface); border-top: 1px solid var(--hairline); padding: var(--space-24) var(--space-6); }
+.site-footer__inner { max-width: var(--container); margin: 0 auto; display: grid; justify-items: start; gap: var(--space-6); }
+.site-footer__wordmark { width: min(320px, 70vw); height: auto; }
+.site-footer__line { margin: 0; color: var(--ink); }
+.site-footer__fine { margin: 0; color: var(--ink-faint); }
+@media (max-width: 767px) { .site-footer { padding: var(--space-16) var(--space-4); } }
