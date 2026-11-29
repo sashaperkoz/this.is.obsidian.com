@@ -51,7 +51,21 @@
 
   <main id="top">
     <header class="ob-hero">
-      <div class="ob-hero__media"><img src="photos/boat-hands-up.jpg" alt="A DJ with both arms raised at the decks under a clear tent on the boat, the crowd's hands up in front of her and the lake behind at sunset" width="1920" height="1280" fetchpriority="high"></div>
+      <div class="ob-hero__media">
+        <video class="site-hero-video" autoplay muted loop playsinline preload="auto" poster="media/obsidian-hero-poster.jpg" aria-hidden="true"><source src="media/obsidian-hero.mp4" type="video/mp4"></video>
+        <script>
+          (function () {
+            var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+            var v = document.currentScript.previousElementSibling;
+            function still() {
+              if (!mq || !mq.matches || !v.parentNode) return;
+              var img = new Image(); img.src = v.getAttribute("poster"); img.alt = ""; img.width = 1920; img.height = 1080;
+              v.pause(); v.parentNode.replaceChild(img, v);
+            }
+            still(); if (mq && mq.addEventListener) mq.addEventListener("change", still);
+          })();
+        </script>
+      </div>
       <div class="ob-hero__inner">
         <h1 class="ob-hero__logo"><img src="obsidian/assets/Logos/lockup-on-dark.png" alt="Obsidian" width="812" height="770"></h1>
         <div class="ob-hero__actions">
